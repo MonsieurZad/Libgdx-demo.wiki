@@ -1,3 +1,3 @@
-Welcome to the Libgdx-demo wiki!
+### Welcome to the Libgdx-demo wiki!
 
-This will provide you some tips regarding how to setup and launch the libgdx demo project.
+You can find addendum and updates for the source code and text from the book
