@@ -1,3 +1,11 @@
 ### Welcome to the Libgdx-demo wiki!
 
-You can find addendum and updates for the source code and text from the book
+Demo project from Learning Libgdx Game Development [PacktPub] available at https://www.packtpub.com/
+
+Here you'll find updates about the book and code from what I've found by reading it.
+
+Please do not hesitate to share this work.
+
+Thanks in advance.
+
+MonsieurZad.
